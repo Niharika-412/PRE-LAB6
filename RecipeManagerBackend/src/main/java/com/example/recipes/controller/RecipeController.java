@@ -14,7 +14,10 @@ import java.util.List;
 public class RecipeController {
     private final RecipeService service;
     public RecipeController(RecipeService service){ this.service = service; }
-
+ @GetMapping("/")
+    public String home() {
+        return "Welcome to the Recipe API! Use /api/recipes to get started.";
+    }
     @GetMapping
     public List<Recipe> all(){ return service.findAll(); }
 
