@@ -71,7 +71,7 @@
 
   <build>
     <!-- WAR name to generate -->
-    <finalName>RecipeBackend</finalName>
+    <finalName>RecipeBackendPre</finalName>
 
     <plugins>
       <!-- Java compiler plugin -->
